@@ -51,6 +51,20 @@ document.addEventListener('DOMContentLoaded', () => {
 		})
 	})
 
+	// Reviews (Swiper)
+	new Swiper('.reviewsSwiper', {
+		slidesPerView: 1,
+		spaceBetween: 24,
+		navigation: {
+			nextEl: '.reviews__btn--next',
+			prevEl: '.reviews__btn--prev',
+		},
+		breakpoints: {
+			640: { slidesPerView: 2 },
+			1024: { slidesPerView: 3 },
+		},
+	})
+
 	// FAQ Accordion (semantic, accessible)
 
 	// Получаем все кнопки аккордеона

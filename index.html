@@ -1,956 +1,1112 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Baikal Shale — Отель</title>
-		<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="shortcut icon" href="/favicon.ico" />
-		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-		<link rel="manifest" href="/site.webmanifest" />
-		<meta
-			name="description"
-			content="Отель Baikal Shale — бронирование номеров, галерея, FAQ."
-		/>
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
-			rel="stylesheet"
-		/>
-		<link
-			rel="stylesheet"
-			href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-		/>
-		<link rel="stylesheet" href="css/main.css" />
-	</head>
-	<body>
-		<!-- ===================== HEADER ===================== -->
-		<header class="header" role="banner">
-			<div class="u-container header__inner">
-				<a class="header__brand" href="#" aria-label="Diamond Luxury Home">
-					<span class="header__brand-title">Baikal Shale</span>
-					<span class="header__brand-badge">Hotel</span>
-				</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Baikal Shale — Отель</title>
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta
+      name="description"
+      content="Отель Baikal Shale — бронирование номеров, галерея, FAQ."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <!-- ===================== HEADER ===================== -->
+    <header class="header" role="banner">
+      <div class="u-container header__inner">
+        <a class="header__brand" href="#" aria-label="Diamond Luxury Home">
+          <span class="header__brand-title">Baikal Shale</span>
+          <span class="header__brand-badge">Hotel</span>
+        </a>
 
-				<nav class="nav" aria-label="Главная навигация" id="site-nav">
-					<ul class="nav__list">
-						<li><a class="nav__link" href="#about">О нас</a></li>
-						<li><a class="nav__link" href="#rooms">Наши номера</a></li>
-						<li><a class="nav__link" href="#gallery">Галерея</a></li>
-						<li><a class="nav__link" href="#faq">FAQ</a></li>
-						<li><a class="nav__link" href="#contact">Контакты</a></li>
-					</ul>
-				</nav>
+        <nav class="nav" aria-label="Главная навигация" id="site-nav">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="#about">О нас</a></li>
+            <li><a class="nav__link" href="#rooms">Наши номера</a></li>
+            <li><a class="nav__link" href="#gallery">Галерея</a></li>
+            <li><a class="nav__link" href="#faq">FAQ</a></li>
+            <li><a class="nav__link" href="#contact">Контакты</a></li>
+          </ul>
+        </nav>
 
-				<div class="header__actions">
-					<a class="header__cta" href="#booking">Забронировать</a>
-					<button
-						class="header__burger"
-						id="burger"
-						aria-controls="site-nav"
-						aria-expanded="false"
-						aria-label="Открыть меню"
-					>
-						☰
-					</button>
-				</div>
-			</div>
-		</header>
+        <div class="header__actions">
+          <a class="header__cta" href="#booking">Забронировать</a>
+          <button
+            class="header__burger"
+            id="burger"
+            aria-controls="site-nav"
+            aria-expanded="false"
+            aria-label="Открыть меню"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
 
-		<main id="main" class="main" role="main">
-			<!-- ===================== HERO ===================== -->
-			<section class="hero" aria-labelledby="hero-title">
-				<div class="hero__media">
-					<img
-						class="hero__image"
-						src="https://images.unsplash.com/photo-1559599238-0e0b2f650b58?q=80&w=1974&auto=format&fit=crop"
-						alt="Уютный номер отеля"
-					/>
-					<div class="hero__overlay" aria-hidden="true"></div>
-					<div class="hero__content u-container">
-						<div>
-							<p class="hero__eyebrow">Get Luxury and Comfort</p>
-							<h1 class="hero__title" id="hero-title">
-								Welcome to the place where luxury meets affordability
-							</h1>
-							<div class="hero__actions">
-								<a class="button button--ghost" href="#about">Подробнее →</a>
-							</div>
-						</div>
-					</div>
-				</div>
+    <main id="main" class="main" role="main">
+      <!-- ===================== HERO ===================== -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__media">
+          <img
+            class="hero__image"
+            src="https://images.unsplash.com/photo-1559599238-0e0b2f650b58?q=80&w=1974&auto=format&fit=crop"
+            alt="Уютный номер отеля"
+          />
+          <div class="hero__overlay" aria-hidden="true"></div>
+          <div class="hero__content u-container">
+            <div>
+              <p class="hero__eyebrow">Get Luxury and Comfort</p>
+              <h1 class="hero__title" id="hero-title">
+                Welcome to the place where luxury meets affordability
+              </h1>
+              <div class="hero__actions">
+                <a class="button button--ghost" href="#about">Подробнее →</a>
+              </div>
+            </div>
+          </div>
+        </div>
 
-				<!-- Booking strip -->
-				<div class="u-container booking" id="booking">
-					<form
-						class="booking__panel"
-						action="#"
-						method="get"
-						aria-label="Проверка доступности номера"
-					>
-						<div class="booking__field">
-							<label class="booking__label" for="checkin">Дата заезда</label>
-							<input
-								class="booking__input"
-								type="date"
-								id="checkin"
-								name="checkin"
-								required
-							/>
-						</div>
-						<div class="booking__field">
-							<label class="booking__label" for="checkout">Дата выезда</label>
-							<input
-								class="booking__input"
-								type="date"
-								id="checkout"
-								name="checkout"
-								required
-							/>
-						</div>
-						<div class="booking__field">
-							<label class="booking__label" for="guests">Кол-во гостей</label>
-							<input
-								class="booking__input"
-								type="number"
-								id="guests"
-								name="guests"
-								min="1"
-								value="2"
-							/>
-						</div>
-						<div class="booking__field">
-							<label class="booking__label" for="room">Комната</label>
-							<select class="booking__input" id="room" name="room">
-								<option>Economy</option>
-								<option>Deluxe</option>
-								<option>Suite</option>
-							</select>
-						</div>
-						<button class="booking__submit" type="submit">Забронировать</button>
-					</form>
-				</div>
-			</section>
+        <!-- Booking strip -->
+        <div class="u-container booking" id="booking">
+          <form
+            class="booking__panel"
+            action="#"
+            method="get"
+            aria-label="Проверка доступности номера"
+          >
+            <div class="booking__field">
+              <label class="booking__label" for="checkin">Дата заезда</label>
+              <input
+                class="booking__input"
+                type="date"
+                id="checkin"
+                name="checkin"
+                required
+              />
+            </div>
+            <div class="booking__field">
+              <label class="booking__label" for="checkout">Дата выезда</label>
+              <input
+                class="booking__input"
+                type="date"
+                id="checkout"
+                name="checkout"
+                required
+              />
+            </div>
+            <div class="booking__field">
+              <label class="booking__label" for="guests">Кол-во гостей</label>
+              <input
+                class="booking__input"
+                type="number"
+                id="guests"
+                name="guests"
+                min="1"
+                value="2"
+              />
+            </div>
+            <div class="booking__field">
+              <label class="booking__label" for="room">Комната</label>
+              <select class="booking__input" id="room" name="room">
+                <option>Economy</option>
+                <option>Deluxe</option>
+                <option>Suite</option>
+              </select>
+            </div>
+            <button class="booking__submit" type="submit">Забронировать</button>
+          </form>
+        </div>
+      </section>
 
-			<!-- ===================== ABOUT ===================== -->
-			<section
-				class="about u-container"
-				id="about"
-				aria-labelledby="about-title"
-			>
-				<div class="section-head">
-					<span>О нас</span>
-					<span class="section-head__line"></span>
-					<span class="section-head__diamond" aria-hidden="true"></span>
-				</div>
+      <!-- ===================== ABOUT ===================== -->
+      <section
+        class="about u-container"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <div class="section-head">
+          <span>О нас</span>
+          <span class="section-head__line"></span>
+          <span class="section-head__diamond" aria-hidden="true"></span>
+        </div>
 
-				<div class="about__grid">
-					<article class="about__text">
-						<h2 class="about__lead" id="about-title">
-							At Diamond Luxury Hotels
-						</h2>
-						<p>
-							We focus on comfort, service and affordability. Pellentesque
-							habitant morbi tristique senectus et netus et malesuada fames. Sed
-							elementum, quam sit amet tempor pretium, arcu velit dictum sem,
-							nec fermentum lorem libero a odio.
-						</p>
-						<p>
-							Etiam tristique, libero nec volutpat fermentum, purus tortor
-							bibendum sapien, sed bibendum quam elit sed arcu.
-						</p>
-						<p>
-							<a class="button about__button" href="#">Read More →</a>
-						</p>
-					</article>
-					<aside class="about__images" aria-label="Фотографии отеля">
-						<img
-							class="about__image about__image--mini"
-							src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=1200&auto=format&fit=crop"
-							alt="Номер с большой кроватью"
-						/>
-						<img
-							class="about__image"
-							src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=1200&auto=format&fit=crop"
-							alt="Номер с большой кроватью"
-						/>
-					</aside>
-				</div>
-			</section>
+        <div class="about__grid">
+          <article class="about__text">
+            <h2 class="about__lead" id="about-title">
+              At Diamond Luxury Hotels
+            </h2>
+            <p>
+              We focus on comfort, service and affordability. Pellentesque
+              habitant morbi tristique senectus et netus et malesuada fames. Sed
+              elementum, quam sit amet tempor pretium, arcu velit dictum sem,
+              nec fermentum lorem libero a odio.
+            </p>
+            <p>
+              Etiam tristique, libero nec volutpat fermentum, purus tortor
+              bibendum sapien, sed bibendum quam elit sed arcu.
+            </p>
+            <p>
+              <a class="button about__button" href="#">Read More →</a>
+            </p>
+          </article>
+          <aside class="about__images" aria-label="Фотографии отеля">
+            <img
+              class="about__image about__image--mini"
+              src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=1200&auto=format&fit=crop"
+              alt="Номер с большой кроватью"
+            />
+            <img
+              class="about__image"
+              src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=1200&auto=format&fit=crop"
+              alt="Номер с большой кроватью"
+            />
+          </aside>
+        </div>
+      </section>
 
-			<!-- ===================== ROOMS ===================== -->
-			<section
-				class="rooms u-container"
-				id="rooms"
-				aria-labelledby="rooms-title"
-			>
-				<div class="rooms__header">
-					<div class="section-head">
-						<span>Наши номера</span>
-						<span class="section-head__line"></span>
-						<span class="section-head__diamond" aria-hidden="true"></span>
-					</div>
-					<h2 class="rooms__title" id="rooms-title">
-						The best room just for you
-					</h2>
-				</div>
+      <!-- ===================== ROOMS ===================== -->
+      <section
+        class="rooms u-container"
+        id="rooms"
+        aria-labelledby="rooms-title"
+      >
+        <div class="rooms__header">
+          <div class="section-head">
+            <span>Наши номера</span>
+            <span class="section-head__line"></span>
+            <span class="section-head__diamond" aria-hidden="true"></span>
+          </div>
+          <h2 class="rooms__title" id="rooms-title">
+            The best room just for you
+          </h2>
+        </div>
 
-				<div class="rooms__grid">
-					<!-- Wide card -->
-					<article class="room-card room-card--wide">
-						<div class="room-card__media">
-							<span class="room-card__badge">$300/night</span>
-							<img
-								class="room-card__image"
-								src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1974&auto=format&fit=crop"
-								alt="Suite King Room"
-							/>
-						</div>
-						<div class="room-card__body">
-							<h3 class="room-card__title">Suite King Room</h3>
-							<p class="room-card__meta">
-								Spacious suite with king-size bed, city view and lounge area.
-							</p>
-						</div>
-					</article>
+        <div class="rooms__grid">
+          <!-- Wide card -->
+          <article class="room-card room-card--wide">
+            <div class="room-card__media">
+              <span class="room-card__badge">$300/night</span>
+              <img
+                class="room-card__image"
+                src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1974&auto=format&fit=crop"
+                alt="Suite King Room"
+              />
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__title">Suite King Room</h3>
+              <p class="room-card__meta">
+                Spacious suite with king-size bed, city view and lounge area.
+              </p>
+            </div>
+          </article>
 
-					<article class="room-card">
-						<div class="room-card__media">
-							<span class="room-card__badge">$240/night</span>
-							<img
-								class="room-card__image"
-								src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1640&auto=format&fit=crop"
-								alt="Deluxe Room"
-							/>
-						</div>
-						<div class="room-card__body">
-							<h3 class="room-card__title">Deluxe Room</h3>
-							<p class="room-card__meta">
-								Modern interior, queen-size bed, workspace and minibar.
-							</p>
-						</div>
-					</article>
+          <article class="room-card">
+            <div class="room-card__media">
+              <span class="room-card__badge">$240/night</span>
+              <img
+                class="room-card__image"
+                src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1640&auto=format&fit=crop"
+                alt="Deluxe Room"
+              />
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__title">Deluxe Room</h3>
+              <p class="room-card__meta">
+                Modern interior, queen-size bed, workspace and minibar.
+              </p>
+            </div>
+          </article>
 
-					<article class="room-card">
-						<div class="room-card__media">
-							<span class="room-card__badge">$190/night</span>
-							<img
-								class="room-card__image"
-								src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4?q=80&w=1640&auto=format&fit=crop"
-								alt="Classic Room"
-							/>
-						</div>
-						<div class="room-card__body">
-							<h3 class="room-card__title">Classic Room</h3>
-							<p class="room-card__meta">
-								Cozy room for two with private bathroom and breakfast.
-							</p>
-						</div>
-					</article>
+          <article class="room-card">
+            <div class="room-card__media">
+              <span class="room-card__badge">$190/night</span>
+              <img
+                class="room-card__image"
+                src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4?q=80&w=1640&auto=format&fit=crop"
+                alt="Classic Room"
+              />
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__title">Classic Room</h3>
+              <p class="room-card__meta">
+                Cozy room for two with private bathroom and breakfast.
+              </p>
+            </div>
+          </article>
 
-					<article class="room-card">
-						<div class="room-card__media">
-							<span class="room-card__badge">$160/night</span>
-							<img
-								class="room-card__image"
-								src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-								alt="Economy Room"
-							/>
-						</div>
-						<div class="room-card__body">
-							<h3 class="room-card__title">Economy Room</h3>
-							<p class="room-card__meta">
-								Affordable choice with everything you need for a good rest.
-							</p>
-						</div>
-					</article>
-					<article class="room-card">
-						<div class="room-card__media">
-							<span class="room-card__badge">$160/night</span>
-							<img
-								class="room-card__image"
-								src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-								alt="Economy Room"
-							/>
-						</div>
-						<div class="room-card__body">
-							<h3 class="room-card__title">Economy Room</h3>
-							<p class="room-card__meta">
-								Affordable choice with everything you need for a good rest.
-							</p>
-						</div>
-					</article>
-				</div>
-			</section>
+          <article class="room-card">
+            <div class="room-card__media">
+              <span class="room-card__badge">$160/night</span>
+              <img
+                class="room-card__image"
+                src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                alt="Economy Room"
+              />
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__title">Economy Room</h3>
+              <p class="room-card__meta">
+                Affordable choice with everything you need for a good rest.
+              </p>
+            </div>
+          </article>
+          <article class="room-card">
+            <div class="room-card__media">
+              <span class="room-card__badge">$160/night</span>
+              <img
+                class="room-card__image"
+                src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                alt="Economy Room"
+              />
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__title">Economy Room</h3>
+              <p class="room-card__meta">
+                Affordable choice with everything you need for a good rest.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
 
-			<!-- ===================== FEATURE OFFER ===================== -->
-			<section class="offer u-container" aria-labelledby="offer-title">
-				<figure class="offer__media">
-					<img
-						src="https://images.unsplash.com/photo-1522706604294-57ea0daa0c8b?q=80&w=1974&auto=format&fit=crop"
-						alt="Просторный номер эконом класса"
-					/>
-				</figure>
-				<article class="offer__content">
-					<div class="section-head">
-						<span>Наши номера</span>
-						<span class="section-head__line"></span>
-						<span class="section-head__diamond" aria-hidden="true"></span>
-					</div>
-					<h2 class="offer__title" id="offer-title">Economy Luxe Room</h2>
-					<p>
-						Elegant design, smart amenities and surprising value. Sed ultrices,
-						quam eget pellentesque posuere, lacus urna volutpat nibh, vel
-						feugiat risus lorem et leo.
-					</p>
-					<div class="offer__perks">
-						<p>
-							<strong>25% discount</strong><br /><span class="u-visually-hidden"
-								>for</span
-							>
-							stay 6+ months
-						</p>
-						<p>
-							<strong>10% discount</strong><br /><span class="u-visually-hidden"
-								>for</span
-							>
-							stay 2+ months
-						</p>
-					</div>
-					<p>
-						<a class="offer__cta" href="#booking">Book Now →</a>
-					</p>
-				</article>
-			</section>
+      <!-- ===================== FEATURE OFFER ===================== -->
+      <section class="offer u-container" aria-labelledby="offer-title">
+        <figure class="offer__media">
+          <img
+            src="https://images.unsplash.com/photo-1522706604294-57ea0daa0c8b?q=80&w=1974&auto=format&fit=crop"
+            alt="Просторный номер эконом класса"
+          />
+        </figure>
+        <article class="offer__content">
+          <div class="section-head">
+            <span>Наши номера</span>
+            <span class="section-head__line"></span>
+            <span class="section-head__diamond" aria-hidden="true"></span>
+          </div>
+          <h2 class="offer__title" id="offer-title">Economy Luxe Room</h2>
+          <p>
+            Elegant design, smart amenities and surprising value. Sed ultrices,
+            quam eget pellentesque posuere, lacus urna volutpat nibh, vel
+            feugiat risus lorem et leo.
+          </p>
+          <div class="offer__perks">
+            <p>
+              <strong>25% discount</strong><br /><span class="u-visually-hidden"
+                >for</span
+              >
+              stay 6+ months
+            </p>
+            <p>
+              <strong>10% discount</strong><br /><span class="u-visually-hidden"
+                >for</span
+              >
+              stay 2+ months
+            </p>
+          </div>
+          <p>
+            <a class="offer__cta" href="#booking">Book Now →</a>
+          </p>
+        </article>
+      </section>
 
-			<!-- ===================== GALLERY ===================== -->
-			<section
-				class="gallery u-container"
-				id="gallery"
-				aria-labelledby="gallery-title"
-			>
-				<div class="section-head">
-					<span>Фотографии</span>
-					<span class="section-head__line"></span>
-					<span class="section-head__diamond" aria-hidden="true"></span>
-				</div>
-				<h2 class="u-visually-hidden" id="gallery-title">Gallery</h2>
-				<h2 class="rooms__title" id="rooms-title">Check Our Hotel Gallery</h2>
-				<p class="gallery__description">
-					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Enim, risus
-					dictum sed sit. Suspendisse congue est pellentesque nec. Sed tincidunt
-					aliquam morbi diam faucibus sodales. Auctor lacus, sed amet velit
-					leo,.
-				</p>
-				<div class="gallery__tabs">
-					<button class="gallery__tab gallery__tab--active" data-tab="all">
-						Dining & Resturant
-					</button>
-					<button class="gallery__tab" data-tab="bedroom">Parking Space</button>
-					<button class="gallery__tab" data-tab="bathroom">Spa</button>
-					<button class="gallery__tab" data-tab="dining">Resort & Pool</button>
-				</div>
-				<div class="gallery__content gallery__content--active" data-tab="all">
-					<div class="swiper gallerySwiper gs-1">
-						<div class="swiper-wrapper">
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-						</div>
-					</div>
-					<div class="gallery__navs">
-						<div class="gallery__nav gallery__prev gp-1">
-							<svg
-								width="24"
-								height="24"
-								viewBox="0 0 24 24"
-								fill="none"
-								xmlns="http://www.w3.org/2000/svg"
-							>
-								<mask
-									id="mask0_1_151"
-									style="mask-type: alpha"
-									maskUnits="userSpaceOnUse"
-									x="0"
-									y="0"
-									width="24"
-									height="24"
-								>
-									<rect
-										y="24"
-										width="24"
-										height="24"
-										transform="rotate(-90 0 24)"
-										fill="#D9D9D9"
-									/>
-								</mask>
-								<g mask="url(#mask0_1_151)">
-									<path
-										d="M22 13H5.825L10.4 17.6L9 19L2 12L9 5L10.425 6.4L5.825 11H22V13Z"
-										fill="currentColor"
-									/>
-								</g>
-							</svg>
-						</div>
-						<div class="gallery__nav gallery__next gn-1">
-							<svg
-								width="24"
-								height="24"
-								viewBox="0 0 24 24"
-								fill="none"
-								xmlns="http://www.w3.org/2000/svg"
-							>
-								<mask
-									id="mask0_1_157"
-									style="mask-type: alpha"
-									maskUnits="userSpaceOnUse"
-									x="0"
-									y="0"
-									width="24"
-									height="24"
-								>
-									<rect
-										x="24"
-										width="24"
-										height="24"
-										transform="rotate(90 24 0)"
-										fill="#D9D9D9"
-									/>
-								</mask>
-								<g mask="url(#mask0_1_157)">
-									<path
-										d="M2 11H18.175L13.6 6.4L15 5L22 12L15 19L13.575 17.6L18.175 13L2 13V11Z"
-										fill="currentColor"
-									/>
-								</g>
-							</svg>
-						</div>
-					</div>
-				</div>
-				<div class="gallery__content" data-tab="bedroom">
-					<div class="swiper gallerySwiper gs-2">
-						<div class="swiper-wrapper">
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-						</div>
-					</div>
-					<div class="gallery__navs">
-						<div class="gallery__nav gallery__prev gp-2">
-							<svg
-								width="24"
-								height="24"
-								viewBox="0 0 24 24"
-								fill="none"
-								xmlns="http://www.w3.org/2000/svg"
-							>
-								<mask
-									id="mask0_1_151"
-									style="mask-type: alpha"
-									maskUnits="userSpaceOnUse"
-									x="0"
-									y="0"
-									width="24"
-									height="24"
-								>
-									<rect
-										y="24"
-										width="24"
-										height="24"
-										transform="rotate(-90 0 24)"
-										fill="#D9D9D9"
-									/>
-								</mask>
-								<g mask="url(#mask0_1_151)">
-									<path
-										d="M22 13H5.825L10.4 17.6L9 19L2 12L9 5L10.425 6.4L5.825 11H22V13Z"
-										fill="currentColor"
-									/>
-								</g>
-							</svg>
-						</div>
-						<div class="gallery__nav gallery__next gn-2">
-							<svg
-								width="24"
-								height="24"
-								viewBox="0 0 24 24"
-								fill="none"
-								xmlns="http://www.w3.org/2000/svg"
-							>
-								<mask
-									id="mask0_1_157"
-									style="mask-type: alpha"
-									maskUnits="userSpaceOnUse"
-									x="0"
-									y="0"
-									width="24"
-									height="24"
-								>
-									<rect
-										x="24"
-										width="24"
-										height="24"
-										transform="rotate(90 24 0)"
-										fill="#D9D9D9"
-									/>
-								</mask>
-								<g mask="url(#mask0_1_157)">
-									<path
-										d="M2 11H18.175L13.6 6.4L15 5L22 12L15 19L13.575 17.6L18.175 13L2 13V11Z"
-										fill="currentColor"
-									/>
-								</g>
-							</svg>
-						</div>
-					</div>
-				</div>
-				<div class="gallery__content" data-tab="bathroom">
-					<div class="swiper gallerySwiper gs-3">
-						<div class="swiper-wrapper">
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-						</div>
-					</div>
-					<div class="gallery__navs">
-						<div class="gallery__nav gallery__prev gp-3">
-							<svg
-								width="24"
-								height="24"
-								viewBox="0 0 24 24"
-								fill="none"
-								xmlns="http://www.w3.org/2000/svg"
-							>
-								<mask
-									id="mask0_1_151"
-									style="mask-type: alpha"
-									maskUnits="userSpaceOnUse"
-									x="0"
-									y="0"
-									width="24"
-									height="24"
-								>
-									<rect
-										y="24"
-										width="24"
-										height="24"
-										transform="rotate(-90 0 24)"
-										fill="#D9D9D9"
-									/>
-								</mask>
-								<g mask="url(#mask0_1_151)">
-									<path
-										d="M22 13H5.825L10.4 17.6L9 19L2 12L9 5L10.425 6.4L5.825 11H22V13Z"
-										fill="currentColor"
-									/>
-								</g>
-							</svg>
-						</div>
-						<div class="gallery__nav gallery__next gn-3">
-							<svg
-								width="24"
-								height="24"
-								viewBox="0 0 24 24"
-								fill="none"
-								xmlns="http://www.w3.org/2000/svg"
-							>
-								<mask
-									id="mask0_1_157"
-									style="mask-type: alpha"
-									maskUnits="userSpaceOnUse"
-									x="0"
-									y="0"
-									width="24"
-									height="24"
-								>
-									<rect
-										x="24"
-										width="24"
-										height="24"
-										transform="rotate(90 24 0)"
-										fill="#D9D9D9"
-									/>
-								</mask>
-								<g mask="url(#mask0_1_157)">
-									<path
-										d="M2 11H18.175L13.6 6.4L15 5L22 12L15 19L13.575 17.6L18.175 13L2 13V11Z"
-										fill="currentColor"
-									/>
-								</g>
-							</svg>
-						</div>
-					</div>
-				</div>
-				<div class="gallery__content" data-tab="dining">
-					<div class="swiper gallerySwiper gs-4">
-						<div class="swiper-wrapper">
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-							<div class="swiper-slide">
-								<img
-									class="gallery__image"
-									src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
-									alt="Просторный номер эконом класса"
-								/>
-							</div>
-						</div>
-					</div>
-					<div class="gallery__navs">
-						<div class="gallery__nav gallery__prev gp-4">
-							<svg
-								width="24"
-								height="24"
-								viewBox="0 0 24 24"
-								fill="none"
-								xmlns="http://www.w3.org/2000/svg"
-							>
-								<mask
-									id="mask0_1_151"
-									style="mask-type: alpha"
-									maskUnits="userSpaceOnUse"
-									x="0"
-									y="0"
-									width="24"
-									height="24"
-								>
-									<rect
-										y="24"
-										width="24"
-										height="24"
-										transform="rotate(-90 0 24)"
-										fill="#D9D9D9"
-									/>
-								</mask>
-								<g mask="url(#mask0_1_151)">
-									<path
-										d="M22 13H5.825L10.4 17.6L9 19L2 12L9 5L10.425 6.4L5.825 11H22V13Z"
-										fill="currentColor"
-									/>
-								</g>
-							</svg>
-						</div>
-						<div class="gallery__nav gallery__next gn-4">
-							<svg
-								width="24"
-								height="24"
-								viewBox="0 0 24 24"
-								fill="none"
-								xmlns="http://www.w3.org/2000/svg"
-							>
-								<mask
-									id="mask0_1_157"
-									style="mask-type: alpha"
-									maskUnits="userSpaceOnUse"
-									x="0"
-									y="0"
-									width="24"
-									height="24"
-								>
-									<rect
-										x="24"
-										width="24"
-										height="24"
-										transform="rotate(90 24 0)"
-										fill="#D9D9D9"
-									/>
-								</mask>
-								<g mask="url(#mask0_1_157)">
-									<path
-										d="M2 11H18.175L13.6 6.4L15 5L22 12L15 19L13.575 17.6L18.175 13L2 13V11Z"
-										fill="currentColor"
-									/>
-								</g>
-							</svg>
-						</div>
-					</div>
-				</div>
-			</section>
+      <!-- ===================== REVIEWS ===================== -->
+      <section
+        class="reviews u-container"
+        id="reviews"
+        aria-labelledby="reviews-title"
+      >
+        <div class="section-head">
+          <span>Отзывы гостей</span>
+          <span class="section-head__line"></span>
+          <span class="section-head__diamond" aria-hidden="true"></span>
+        </div>
+        <h2 class="u-visually-hidden" id="reviews-title">Отзывы гостей</h2>
 
-			<!-- ===================== FAQ ===================== -->
-			<section class="faq u-container" id="faq" aria-labelledby="faq-title">
-				<div class="section-head">
-					<span>Часто задаваемые вопросы</span>
-					<span class="section-head__line"></span>
-					<span class="section-head__diamond" aria-hidden="true"></span>
-				</div>
-				<h2 class="u-visually-hidden" id="faq-title">
-					Frequently Asked Questions
-				</h2>
+        <div class="swiper reviewsSwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__author-info">
+                    <span class="review-card__author">Анна Петрова</span>
+                    <span class="review-card__date">15 марта 2025</span>
+                  </div>
+                  <img
+                    class="review-card__platform"
+                    src="yandex.png"
+                    alt="Яндекс"
+                  />
+                </div>
+                <p class="review-card__text">
+                  Замечательный отель с потрясающим видом на Байкал. Персонал
+                  очень внимателен и доброжелателен. Обязательно вернёмся!
+                </p>
+              </article>
+            </div>
 
-				<div class="accordion" role="region" aria-label="Частые вопросы">
-					<div class="accordion__item" aria-expanded="false">
-						<button
-							class="accordion__button"
-							type="button"
-							aria-controls="faq-panel-1"
-							aria-expanded="false"
-						>
-							<span class="accordion__title">Во сколько заезд и выезд?</span>
-							<span class="accordion__icon" aria-hidden></span>
-						</button>
-						<div class="accordion__panel" id="faq-panel-1" hidden>
-							<p>
-								Заезд с 14:00, выезд до 12:00. Возможен ранний заезд/поздний
-								выезд по запросу.
-							</p>
-						</div>
-					</div>
+            <div class="swiper-slide">
+              <article class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__author-info">
+                    <span class="review-card__author">Михаил Соколов</span>
+                    <span class="review-card__date">2 февраля 2025</span>
+                  </div>
+                  <img
+                    class="review-card__platform"
+                    src="2gis.png"
+                    alt="2GIS"
+                  />
+                </div>
+                <p class="review-card__text">
+                  Отличное место для отдыха. Номера чистые и просторные, завтрак
+                  очень вкусный. Советую всем, кто едет на Байкал.
+                </p>
+              </article>
+            </div>
 
-					<div class="accordion__item" aria-expanded="false">
-						<button
-							class="accordion__button"
-							type="button"
-							aria-controls="faq-panel-2"
-							aria-expanded="false"
-						>
-							<span class="accordion__title">Есть ли бесплатная парковка?</span>
-							<span class="accordion__icon" aria-hidden></span>
-						</button>
-						<div class="accordion__panel" id="faq-panel-2" hidden>
-							<p>
-								Да, для гостей доступна охраняемая парковка на территории отеля.
-							</p>
-						</div>
-					</div>
+            <div class="swiper-slide">
+              <article class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__author-info">
+                    <span class="review-card__author">Екатерина Волкова</span>
+                    <span class="review-card__date">20 января 2025</span>
+                  </div>
+                  <img
+                    class="review-card__platform"
+                    src="yandex.png"
+                    alt="Яндекс"
+                  />
+                </div>
+                <p class="review-card__text">
+                  Тихое, уютное место с невероятной природой вокруг. Очень
+                  понравилась атмосфера и уровень сервиса. Рекомендую всей
+                  семьёй!
+                </p>
+              </article>
+            </div>
 
-					<div class="accordion__item" aria-expanded="false">
-						<button
-							class="accordion__button"
-							type="button"
-							aria-controls="faq-panel-3"
-							aria-expanded="false"
-						>
-							<span class="accordion__title">Можно ли с животными?</span>
-							<span class="accordion__icon" aria-hidden></span>
-						</button>
-						<div class="accordion__panel" id="faq-panel-3" hidden>
-							<p>
-								Да, мы дружелюбны к питомцам. Пожалуйста, сообщите заранее при
-								бронировании.
-							</p>
-						</div>
-					</div>
+            <div class="swiper-slide">
+              <article class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__author-info">
+                    <span class="review-card__author">Дмитрий Краснов</span>
+                    <span class="review-card__date">5 января 2025</span>
+                  </div>
+                  <img
+                    class="review-card__platform"
+                    src="2gis.png"
+                    alt="2GIS"
+                  />
+                </div>
+                <p class="review-card__text">
+                  Были здесь на Новый год — незабываемо! Красивые виды, тёплый
+                  приём и очень вкусная кухня. Однозначно вернёмся ещё раз.
+                </p>
+              </article>
+            </div>
 
-					<div class="accordion__item" aria-expanded="false">
-						<button
-							class="accordion__button"
-							type="button"
-							aria-controls="faq-panel-4"
-							aria-expanded="false"
-						>
-							<span class="accordion__title"
-								>Какие способы оплаты принимаете?</span
-							>
-							<span class="accordion__icon" aria-hidden></span>
-						</button>
-						<div class="accordion__panel" id="faq-panel-4" hidden>
-							<p>
-								Мы принимаем карты Visa/Mastercard, Mir, Apple Pay/Google Pay и
-								наличные.
-							</p>
-						</div>
-					</div>
-				</div>
-			</section>
-		</main>
+            <div class="swiper-slide">
+              <article class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__author-info">
+                    <span class="review-card__author">Ольга Белова</span>
+                    <span class="review-card__date">18 декабря 2024</span>
+                  </div>
+                  <img
+                    class="review-card__platform"
+                    src="yandex.png"
+                    alt="Яндекс"
+                  />
+                </div>
+                <p class="review-card__text">
+                  Прекрасный отель, всё продумано до мелочей. Особенно впечатлил
+                  вид из окна на озеро. Сервис на высшем уровне, спасибо
+                  команде!
+                </p>
+              </article>
+            </div>
+          </div>
+          <div class="reviews__nav">
+            <button
+              class="reviews__btn reviews__btn--prev"
+              aria-label="Предыдущий отзыв"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M22 13H5.825L10.4 17.6L9 19L2 12L9 5L10.425 6.4L5.825 11H22V13Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <button
+              class="reviews__btn reviews__btn--next"
+              aria-label="Следующий отзыв"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M2 11H18.175L13.6 6.4L15 5L22 12L15 19L13.575 17.6L18.175 13H2V11Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
 
-		<!-- ===================== FOOTER ===================== -->
-		<footer class="footer" id="contact" role="contentinfo">
-			<div class="u-container footer__top">
-				<div class="footer__grid">
-					<div>
-						<div class="footer__brand">Baikal Shale</div>
-						<p>ООО "БайкалПремиум"</p>
-						<p class="footer__muted">
-							email:
-							<a href="mailto:booking@baikalvisa.ru">booking@baikalvisa.ru</a
-							><br />тел.: <a href="tel:+7(3952) 550-464">+7(3952) 550-464</a>
-						</p>
-					</div>
-					<nav aria-label="Learn more">
-						<h3 class="u-visually-hidden">Learn More</h3>
-						<ul>
-							<li><a href="#about">О нас</a></li>
-							<li><a href="#rooms">Наши номера</a></li>
-							<li><a href="#faq">Галерея</a></li>
-						</ul>
-					</nav>
-					<nav aria-label="Resources">
-						<h3 class="u-visually-hidden">Resources</h3>
-						<ul>
-							<li><a href="#">Faq</a></li>
-							<li><a href="#">Контакты</a></li>
-						</ul>
-					</nav>
-				</div>
-			</div>
-			<div class="footer__bottom">
-				<div class="u-container">
-					© <span id="year"></span> ВНИМАНИЕ! Вся информация, опубликованная на
-					сайте www.baikalvisa.ru, не является публичной офертой. Детали по
-					каждому конкретному туру или услуге уточняйте у менеджеров. © ООО
-					«БайкалПрофиТур». Правообладателем данного доменного имени и
-					материалов, размещенных на нём является Леник Станислав Евгеньевич,
-					электронная почта - 890251329sl@gmail.com Любое использование этих
-					материалов без получения письменного согласования запрещено.
-				</div>
-			</div>
-		</footer>
+      <!-- ===================== GALLERY ===================== -->
+      <section
+        class="gallery u-container"
+        id="gallery"
+        aria-labelledby="gallery-title"
+      >
+        <div class="section-head">
+          <span>Фотографии</span>
+          <span class="section-head__line"></span>
+          <span class="section-head__diamond" aria-hidden="true"></span>
+        </div>
+        <h2 class="u-visually-hidden" id="gallery-title">Gallery</h2>
+        <h2 class="rooms__title" id="rooms-title">Check Our Hotel Gallery</h2>
+        <p class="gallery__description">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Enim, risus
+          dictum sed sit. Suspendisse congue est pellentesque nec. Sed tincidunt
+          aliquam morbi diam faucibus sodales. Auctor lacus, sed amet velit
+          leo,.
+        </p>
+        <div class="gallery__tabs">
+          <button class="gallery__tab gallery__tab--active" data-tab="all">
+            Dining & Resturant
+          </button>
+          <button class="gallery__tab" data-tab="bedroom">Parking Space</button>
+          <button class="gallery__tab" data-tab="bathroom">Spa</button>
+          <button class="gallery__tab" data-tab="dining">Resort & Pool</button>
+        </div>
+        <div class="gallery__content gallery__content--active" data-tab="all">
+          <div class="swiper gallerySwiper gs-1">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="gallery__navs">
+            <div class="gallery__nav gallery__prev gp-1">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <mask
+                  id="mask0_1_151"
+                  style="mask-type: alpha"
+                  maskUnits="userSpaceOnUse"
+                  x="0"
+                  y="0"
+                  width="24"
+                  height="24"
+                >
+                  <rect
+                    y="24"
+                    width="24"
+                    height="24"
+                    transform="rotate(-90 0 24)"
+                    fill="#D9D9D9"
+                  />
+                </mask>
+                <g mask="url(#mask0_1_151)">
+                  <path
+                    d="M22 13H5.825L10.4 17.6L9 19L2 12L9 5L10.425 6.4L5.825 11H22V13Z"
+                    fill="currentColor"
+                  />
+                </g>
+              </svg>
+            </div>
+            <div class="gallery__nav gallery__next gn-1">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <mask
+                  id="mask0_1_157"
+                  style="mask-type: alpha"
+                  maskUnits="userSpaceOnUse"
+                  x="0"
+                  y="0"
+                  width="24"
+                  height="24"
+                >
+                  <rect
+                    x="24"
+                    width="24"
+                    height="24"
+                    transform="rotate(90 24 0)"
+                    fill="#D9D9D9"
+                  />
+                </mask>
+                <g mask="url(#mask0_1_157)">
+                  <path
+                    d="M2 11H18.175L13.6 6.4L15 5L22 12L15 19L13.575 17.6L18.175 13L2 13V11Z"
+                    fill="currentColor"
+                  />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__content" data-tab="bedroom">
+          <div class="swiper gallerySwiper gs-2">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="gallery__navs">
+            <div class="gallery__nav gallery__prev gp-2">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <mask
+                  id="mask0_1_151"
+                  style="mask-type: alpha"
+                  maskUnits="userSpaceOnUse"
+                  x="0"
+                  y="0"
+                  width="24"
+                  height="24"
+                >
+                  <rect
+                    y="24"
+                    width="24"
+                    height="24"
+                    transform="rotate(-90 0 24)"
+                    fill="#D9D9D9"
+                  />
+                </mask>
+                <g mask="url(#mask0_1_151)">
+                  <path
+                    d="M22 13H5.825L10.4 17.6L9 19L2 12L9 5L10.425 6.4L5.825 11H22V13Z"
+                    fill="currentColor"
+                  />
+                </g>
+              </svg>
+            </div>
+            <div class="gallery__nav gallery__next gn-2">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <mask
+                  id="mask0_1_157"
+                  style="mask-type: alpha"
+                  maskUnits="userSpaceOnUse"
+                  x="0"
+                  y="0"
+                  width="24"
+                  height="24"
+                >
+                  <rect
+                    x="24"
+                    width="24"
+                    height="24"
+                    transform="rotate(90 24 0)"
+                    fill="#D9D9D9"
+                  />
+                </mask>
+                <g mask="url(#mask0_1_157)">
+                  <path
+                    d="M2 11H18.175L13.6 6.4L15 5L22 12L15 19L13.575 17.6L18.175 13L2 13V11Z"
+                    fill="currentColor"
+                  />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__content" data-tab="bathroom">
+          <div class="swiper gallerySwiper gs-3">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="gallery__navs">
+            <div class="gallery__nav gallery__prev gp-3">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <mask
+                  id="mask0_1_151"
+                  style="mask-type: alpha"
+                  maskUnits="userSpaceOnUse"
+                  x="0"
+                  y="0"
+                  width="24"
+                  height="24"
+                >
+                  <rect
+                    y="24"
+                    width="24"
+                    height="24"
+                    transform="rotate(-90 0 24)"
+                    fill="#D9D9D9"
+                  />
+                </mask>
+                <g mask="url(#mask0_1_151)">
+                  <path
+                    d="M22 13H5.825L10.4 17.6L9 19L2 12L9 5L10.425 6.4L5.825 11H22V13Z"
+                    fill="currentColor"
+                  />
+                </g>
+              </svg>
+            </div>
+            <div class="gallery__nav gallery__next gn-3">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <mask
+                  id="mask0_1_157"
+                  style="mask-type: alpha"
+                  maskUnits="userSpaceOnUse"
+                  x="0"
+                  y="0"
+                  width="24"
+                  height="24"
+                >
+                  <rect
+                    x="24"
+                    width="24"
+                    height="24"
+                    transform="rotate(90 24 0)"
+                    fill="#D9D9D9"
+                  />
+                </mask>
+                <g mask="url(#mask0_1_157)">
+                  <path
+                    d="M2 11H18.175L13.6 6.4L15 5L22 12L15 19L13.575 17.6L18.175 13L2 13V11Z"
+                    fill="currentColor"
+                  />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__content" data-tab="dining">
+          <div class="swiper gallerySwiper gs-4">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1640&auto=format&fit=crop"
+                  alt="Просторный номер эконом класса"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="gallery__navs">
+            <div class="gallery__nav gallery__prev gp-4">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <mask
+                  id="mask0_1_151"
+                  style="mask-type: alpha"
+                  maskUnits="userSpaceOnUse"
+                  x="0"
+                  y="0"
+                  width="24"
+                  height="24"
+                >
+                  <rect
+                    y="24"
+                    width="24"
+                    height="24"
+                    transform="rotate(-90 0 24)"
+                    fill="#D9D9D9"
+                  />
+                </mask>
+                <g mask="url(#mask0_1_151)">
+                  <path
+                    d="M22 13H5.825L10.4 17.6L9 19L2 12L9 5L10.425 6.4L5.825 11H22V13Z"
+                    fill="currentColor"
+                  />
+                </g>
+              </svg>
+            </div>
+            <div class="gallery__nav gallery__next gn-4">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <mask
+                  id="mask0_1_157"
+                  style="mask-type: alpha"
+                  maskUnits="userSpaceOnUse"
+                  x="0"
+                  y="0"
+                  width="24"
+                  height="24"
+                >
+                  <rect
+                    x="24"
+                    width="24"
+                    height="24"
+                    transform="rotate(90 24 0)"
+                    fill="#D9D9D9"
+                  />
+                </mask>
+                <g mask="url(#mask0_1_157)">
+                  <path
+                    d="M2 11H18.175L13.6 6.4L15 5L22 12L15 19L13.575 17.6L18.175 13L2 13V11Z"
+                    fill="currentColor"
+                  />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
 
-		<!-- Swiper JS -->
-		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-		<script src="js/main.js"></script>
-	</body>
+      <!-- ===================== FAQ ===================== -->
+      <section class="faq u-container" id="faq" aria-labelledby="faq-title">
+        <div class="section-head">
+          <span>Часто задаваемые вопросы</span>
+          <span class="section-head__line"></span>
+          <span class="section-head__diamond" aria-hidden="true"></span>
+        </div>
+        <h2 class="u-visually-hidden" id="faq-title">
+          Frequently Asked Questions
+        </h2>
+
+        <div class="accordion" role="region" aria-label="Частые вопросы">
+          <div class="accordion__item" aria-expanded="false">
+            <button
+              class="accordion__button"
+              type="button"
+              aria-controls="faq-panel-1"
+              aria-expanded="false"
+            >
+              <span class="accordion__title">Во сколько заезд и выезд?</span>
+              <span class="accordion__icon" aria-hidden></span>
+            </button>
+            <div class="accordion__panel" id="faq-panel-1" hidden>
+              <p>
+                Заезд с 14:00, выезд до 12:00. Возможен ранний заезд/поздний
+                выезд по запросу.
+              </p>
+            </div>
+          </div>
+
+          <div class="accordion__item" aria-expanded="false">
+            <button
+              class="accordion__button"
+              type="button"
+              aria-controls="faq-panel-2"
+              aria-expanded="false"
+            >
+              <span class="accordion__title">Есть ли бесплатная парковка?</span>
+              <span class="accordion__icon" aria-hidden></span>
+            </button>
+            <div class="accordion__panel" id="faq-panel-2" hidden>
+              <p>
+                Да, для гостей доступна охраняемая парковка на территории отеля.
+              </p>
+            </div>
+          </div>
+
+          <div class="accordion__item" aria-expanded="false">
+            <button
+              class="accordion__button"
+              type="button"
+              aria-controls="faq-panel-3"
+              aria-expanded="false"
+            >
+              <span class="accordion__title">Можно ли с животными?</span>
+              <span class="accordion__icon" aria-hidden></span>
+            </button>
+            <div class="accordion__panel" id="faq-panel-3" hidden>
+              <p>
+                Да, мы дружелюбны к питомцам. Пожалуйста, сообщите заранее при
+                бронировании.
+              </p>
+            </div>
+          </div>
+
+          <div class="accordion__item" aria-expanded="false">
+            <button
+              class="accordion__button"
+              type="button"
+              aria-controls="faq-panel-4"
+              aria-expanded="false"
+            >
+              <span class="accordion__title"
+                >Какие способы оплаты принимаете?</span
+              >
+              <span class="accordion__icon" aria-hidden></span>
+            </button>
+            <div class="accordion__panel" id="faq-panel-4" hidden>
+              <p>
+                Мы принимаем карты Visa/Mastercard, Mir, Apple Pay/Google Pay и
+                наличные.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer" id="contact" role="contentinfo">
+      <div class="u-container footer__top">
+        <div class="footer__grid">
+          <div>
+            <div class="footer__brand">Baikal Shale</div>
+            <p>ООО "БайкалПремиум"</p>
+            <p class="footer__muted">
+              email:
+              <a href="mailto:booking@baikalvisa.ru">booking@baikalvisa.ru</a
+              ><br />тел.: <a href="tel:+7(3952) 550-464">+7(3952) 550-464</a>
+            </p>
+          </div>
+          <nav aria-label="Learn more">
+            <h3 class="u-visually-hidden">Learn More</h3>
+            <ul>
+              <li><a href="#about">О нас</a></li>
+              <li><a href="#rooms">Наши номера</a></li>
+              <li><a href="#faq">Галерея</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Resources">
+            <h3 class="u-visually-hidden">Resources</h3>
+            <ul>
+              <li><a href="#">Faq</a></li>
+              <li><a href="#">Контакты</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="u-container">
+          © <span id="year"></span> ВНИМАНИЕ! Вся информация, опубликованная на
+          сайте www.baikalvisa.ru, не является публичной офертой. Детали по
+          каждому конкретному туру или услуге уточняйте у менеджеров. © ООО
+          «БайкалПрофиТур». Правообладателем данного доменного имени и
+          материалов, размещенных на нём является Леник Станислав Евгеньевич,
+          электронная почта - 890251329sl@gmail.com Любое использование этих
+          материалов без получения письменного согласования запрещено.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
 </html>
